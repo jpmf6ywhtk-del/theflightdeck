@@ -1,0 +1,10 @@
+{
+  "name": "the-flight-deck",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/fetch-content.mjs && node build.mjs",
+    "test": "node scripts/test-api.cjs"
+  },
+  "engines": { "node": ">=18" }
+}
